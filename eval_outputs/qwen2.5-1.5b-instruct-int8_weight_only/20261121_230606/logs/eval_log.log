@@ -1,0 +1,555 @@
+2026-11-21 23:06:06 - evalscope - INFO: Running with native backend
+2026-11-21 23:06:06 - evalscope - INFO: Dump task config to ./eval_outputs/qwen2.5-1.5b-instruct-int8_weight_only/20261121_230606/configs/task_config.yaml
+2026-11-21 23:06:06 - evalscope - INFO: {
+    "model_id": "qwen2.5-1.5b-instruct-int8_weight_only",
+    "model_args": {},
+    "model_task": "text_generation",
+    "chat_template": null,
+    "datasets": [
+        "mmlu",
+        "mmlu_pro",
+        "hellaswag"
+    ],
+    "dataset_args": {},
+    "dataset_dir": "/home/ivan_poblette/.cache/modelscope/hub/datasets",
+    "dataset_hub": "modelscope",
+    "repeats": 1,
+    "eval_type": "openai_api",
+    "eval_backend": "Native",
+    "eval_config": null,
+    "limit": null,
+    "eval_batch_size": 32,
+    "use_cache": null,
+    "rerun_review": false,
+    "work_dir": "./eval_outputs/qwen2.5-1.5b-instruct-int8_weight_only/20261121_230606",
+    "no_timestamp": false,
+    "enable_progress_tracker": false,
+    "ignore_errors": false,
+    "debug": false,
+    "dry_run": false,
+    "seed": 42,
+    "api_url": "http://127.0.0.1:8801/v1",
+    "api_key": "**********",
+    "timeout": null,
+    "stream": null,
+    "judge": {
+        "strategy": "auto",
+        "models": [],
+        "contract": {
+            "system_prompt": null,
+            "prompt_template": null,
+            "score_mapping": null,
+            "score_type": "pattern"
+        },
+        "repeats": 1,
+        "position_swap": "auto",
+        "aggregation": "mean",
+        "min_valid_judges": 1
+    },
+    "analysis_report": false,
+    "collect_perf": true,
+    "use_sandbox": false,
+    "sandbox_type": "docker",
+    "sandbox_manager_config": {},
+    "evalscope_version": "1.15.0",
+    "model": "qwen2.5-1.5b-instruct-int8_weight_only",
+    "generation_config": {
+        "batch_size": 32,
+        "max_tokens": 512,
+        "temperature": 0.0
+    },
+    "sandbox": {
+        "enabled": false,
+        "engine": "docker",
+        "default_config": {},
+        "manager_config": {},
+        "pool_size": null
+    },
+    "agent_config": null
+}
+2026-11-21 23:06:06 - evalscope - INFO: Start loading benchmark dataset: mmlu
+2026-11-21 23:06:08 - evalscope - INFO: mmlu: 14042 samples to evaluate (57 subsets)
+2026-11-21 23:06:08 - evalscope - INFO: Subsets of mmlu: ['abstract_algebra', 'anatomy', 'astronomy', 'business_ethics', 'clinical_knowledge', 'college_biology', 'college_chemistry', 'college_computer_science', 'college_mathematics', 'college_medicine', 'college_physics', 'computer_security', 'conceptual_physics', 'econometrics', 'electrical_engineering', 'elementary_mathematics', 'formal_logic', 'global_facts', 'high_school_biology', 'high_school_chemistry', 'high_school_computer_science', 'high_school_european_history', 'high_school_geography', 'high_school_government_and_politics', 'high_school_macroeconomics', 'high_school_mathematics', 'high_school_microeconomics', 'high_school_physics', 'high_school_psychology', 'high_school_statistics', 'high_school_us_history', 'high_school_world_history', 'human_aging', 'human_sexuality', 'international_law', 'jurisprudence', 'logical_fallacies', 'machine_learning', 'management', 'marketing', 'medical_genetics', 'miscellaneous', 'moral_disputes', 'moral_scenarios', 'nutrition', 'philosophy', 'prehistory', 'professional_accounting', 'professional_law', 'professional_medicine', 'professional_psychology', 'public_relations', 'security_studies', 'sociology', 'us_foreign_policy', 'virology', 'world_religions']
+2026-11-21 23:06:10 - evalscope - INFO: Loading model for prediction...
+2026-11-21 23:06:10 - evalscope - INFO: Creating model qwen2.5-1.5b-instruct-int8_weight_only with eval_type=openai_api base_url=http://127.0.0.1:8801/v1, config={'retries': 5, 'retry_interval': 10, 'batch_size': 32, 'max_tokens': 512, 'temperature': 0.0, 'anthropic_cache_strategy': 'evaluation'}, model_args={}
+2026-11-21 23:06:14 - evalscope - INFO: Model loaded successfully.
+2026-11-21 23:07:11 - evalscope - INFO: Evaluating[mmlu]   4%| 618/14042 [Elapsed: 01:00 < Remaining: 12:21, 18.10it/s]
+2026-11-21 23:08:12 - evalscope - INFO: Evaluating[mmlu]   8%| 1103/14042 [Elapsed: 02:01 < Remaining: 36:56,  5.84it/s]
+2026-11-21 23:09:13 - evalscope - INFO: Evaluating[mmlu]  10%| 1411/14042 [Elapsed: 03:02 < Remaining: 49:36,  4.24it/s]
+2026-11-21 23:10:13 - evalscope - INFO: Evaluating[mmlu]  13%| 1829/14042 [Elapsed: 04:02 < Remaining: 18:24, 11.06it/s]
+2026-11-21 23:11:14 - evalscope - INFO: Evaluating[mmlu]  17%| 2328/14042 [Elapsed: 05:03 < Remaining: 29:16,  6.67it/s]
+2026-11-21 23:12:14 - evalscope - INFO: Evaluating[mmlu]  21%| 2914/14042 [Elapsed: 06:03 < Remaining: 14:43, 12.59it/s]
+2026-11-21 23:13:15 - evalscope - INFO: Evaluating[mmlu]  25%| 3455/14042 [Elapsed: 07:04 < Remaining: 10:15, 17.21it/s]
+2026-11-21 23:14:15 - evalscope - INFO: Evaluating[mmlu]  28%| 3971/14042 [Elapsed: 08:04 < Remaining: 20:07,  8.34it/s]
+2026-11-21 23:15:15 - evalscope - INFO: Evaluating[mmlu]  31%| 4318/14042 [Elapsed: 09:05 < Remaining: 34:21,  4.72it/s]
+2026-11-21 23:16:16 - evalscope - INFO: Evaluating[mmlu]  33%| 4599/14042 [Elapsed: 10:05 < Remaining: 19:28,  8.08it/s]
+2026-11-21 23:17:17 - evalscope - INFO: Evaluating[mmlu]  36%| 5123/14042 [Elapsed: 11:06 < Remaining: 10:06, 14.70it/s]
+2026-11-21 23:18:17 - evalscope - INFO: Evaluating[mmlu]  40%| 5609/14042 [Elapsed: 12:06 < Remaining: 27:05,  5.19it/s]
+2026-11-21 23:19:17 - evalscope - INFO: Evaluating[mmlu]  47%| 6562/14042 [Elapsed: 13:06 < Remaining: 07:01, 17.73it/s]
+2026-11-21 23:20:18 - evalscope - INFO: Evaluating[mmlu]  52%| 7289/14042 [Elapsed: 14:07 < Remaining: 09:11, 12.25it/s]
+2026-11-21 23:21:18 - evalscope - INFO: Evaluating[mmlu]  58%| 8120/14042 [Elapsed: 15:07 < Remaining: 06:07, 16.13it/s]
+2026-11-21 23:22:19 - evalscope - INFO: Evaluating[mmlu]  68%| 9500/14042 [Elapsed: 16:08 < Remaining: 02:36, 29.00it/s]
+2026-11-21 23:23:19 - evalscope - INFO: Evaluating[mmlu]  71%| 9983/14042 [Elapsed: 17:08 < Remaining: 09:11,  7.36it/s]
+2026-11-21 23:24:19 - evalscope - INFO: Evaluating[mmlu]  75%| 10535/14042 [Elapsed: 18:09 < Remaining: 09:25,  6.20it/s]
+2026-11-21 23:25:20 - evalscope - INFO: Evaluating[mmlu]  82%| 11547/14042 [Elapsed: 19:09 < Remaining: 02:05, 19.94it/s]
+2026-11-21 23:26:20 - evalscope - INFO: Evaluating[mmlu]  91%| 12791/14042 [Elapsed: 20:09 < Remaining: 00:56, 22.31it/s]
+2026-11-21 23:27:21 - evalscope - INFO: Evaluating[mmlu]  98%| 13791/14042 [Elapsed: 21:10 < Remaining: 00:14, 17.63it/s]
+2026-11-21 23:27:49 - evalscope - INFO: Evaluating[mmlu] 100%| 14042/14042 [Elapsed: 21:38 < Remaining: 00:00,  9.14it/s]
+2026-11-21 23:27:49 - evalscope - INFO: mmlu: predictions complete, aggregating scores...
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: abstract_algebra
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: anatomy
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: astronomy
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: business_ethics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: clinical_knowledge
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: college_biology
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: college_chemistry
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: college_computer_science
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: college_mathematics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: college_medicine
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: college_physics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: computer_security
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: conceptual_physics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: econometrics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: electrical_engineering
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: elementary_mathematics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: formal_logic
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: global_facts
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_biology
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_chemistry
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_computer_science
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_european_history
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_geography
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_government_and_politics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_macroeconomics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_mathematics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_microeconomics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_physics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_psychology
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_statistics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_us_history
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: high_school_world_history
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: human_aging
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: human_sexuality
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: international_law
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: jurisprudence
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: logical_fallacies
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: machine_learning
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: management
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: marketing
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: medical_genetics
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: miscellaneous
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: moral_disputes
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: moral_scenarios
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: nutrition
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: philosophy
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: prehistory
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: professional_accounting
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: professional_law
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: professional_medicine
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: professional_psychology
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: public_relations
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: security_studies
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: sociology
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: us_foreign_policy
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: virology
+2026-11-21 23:27:49 - evalscope - INFO: Aggregating scores for subset: world_religions
+2026-11-21 23:27:49 - evalscope - INFO: Generating report...
+2026-11-21 23:27:49 - evalscope - INFO: 
+mmlu report table:
+┌────────────────────────────────────────┬───────────┬────────────┬─────────────────────────────────────┬───────┬───────────┬─────────┬────────────────┐
+│ Model                                  │ Dataset   │ Metric     │ Subset                              │   Num │   Correct │ Score   │ Category       │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ formal_logic                        │   126 │        54 │ 42.9%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_european_history        │   165 │       123 │ 74.6%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_us_history              │   204 │       138 │ 67.7%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_world_history           │   237 │       168 │ 70.9%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ international_law                   │   121 │        83 │ 68.6%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ jurisprudence                       │   108 │        73 │ 67.6%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ logical_fallacies                   │   163 │       113 │ 69.3%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ moral_disputes                      │   346 │       188 │ 54.3%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ moral_scenarios                     │   895 │       276 │ 30.8%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ philosophy                          │   311 │       162 │ 52.1%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ prehistory                          │   324 │       207 │ 63.9%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ professional_law                    │  1534 │       570 │ 37.2%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ world_religions                     │   171 │       119 │ 69.6%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ anatomy                             │   135 │        66 │ 48.9%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ business_ethics                     │   100 │        63 │ 63%     │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ clinical_knowledge                  │   265 │       172 │ 64.9%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ college_medicine                    │   173 │        93 │ 53.8%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ global_facts                        │   100 │        25 │ 25%     │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ human_aging                         │   223 │       115 │ 51.6%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ management                          │   103 │        68 │ 66%     │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ marketing                           │   234 │       182 │ 77.8%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ medical_genetics                    │   100 │        57 │ 57%     │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ miscellaneous                       │   783 │       536 │ 68.5%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ nutrition                           │   306 │       185 │ 60.5%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ professional_accounting             │   282 │       122 │ 43.3%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ professional_medicine               │   272 │       137 │ 50.4%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ virology                            │   166 │        77 │ 46.4%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ abstract_algebra                    │   100 │        32 │ 32%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ astronomy                           │   152 │       103 │ 67.8%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ college_biology                     │   144 │        87 │ 60.4%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ college_chemistry                   │   100 │        38 │ 38%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ college_computer_science            │   100 │        35 │ 35%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ college_mathematics                 │   100 │        27 │ 27%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ college_physics                     │   102 │        40 │ 39.2%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ computer_security                   │   100 │        64 │ 64%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ conceptual_physics                  │   235 │       139 │ 59.2%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ electrical_engineering              │   145 │        84 │ 57.9%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ elementary_mathematics              │   378 │       298 │ 78.8%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_biology                 │   310 │       211 │ 68.1%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_chemistry               │   203 │        90 │ 44.3%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_computer_science        │   100 │        65 │ 65%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_mathematics             │   270 │       137 │ 50.7%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_physics                 │   151 │        56 │ 37.1%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_statistics              │   216 │       115 │ 53.2%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ machine_learning                    │   112 │        37 │ 33%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ econometrics                        │   114 │        47 │ 41.2%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_geography               │   198 │       133 │ 67.2%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_government_and_politics │   193 │       143 │ 74.1%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_macroeconomics          │   390 │       218 │ 55.9%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_microeconomics          │   238 │       138 │ 58%     │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_psychology              │   545 │       413 │ 75.8%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ human_sexuality                     │   131 │        80 │ 61.1%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ professional_psychology             │   612 │       349 │ 57%     │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ public_relations                    │   110 │        64 │ 58.2%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ security_studies                    │   245 │       172 │ 70.2%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ sociology                           │   201 │       145 │ 72.1%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ us_foreign_policy                   │   100 │        74 │ 74%     │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ OVERALL                             │ 14042 │      7806 │ 55.6%   │ -              │
+└────────────────────────────────────────┴───────────┴────────────┴─────────────────────────────────────┴───────┴───────────┴─────────┴────────────────┘ 
+
+2026-11-21 23:27:49 - evalscope - INFO: Skipping report analysis (`analysis_report=False`).
+2026-11-21 23:27:49 - evalscope - INFO: Dump report to: ./eval_outputs/qwen2.5-1.5b-instruct-int8_weight_only/20261121_230606/reports/qwen2.5-1.5b-instruct-int8_weight_only/mmlu.json 
+
+2026-11-21 23:27:49 - evalscope - INFO: 
+mmlu perf table:
+Model                                   Dataset      Num  Avg Lat    Avg TTFT    Avg TPOT    Avg Thpt       Avg In    Avg Out
+--------------------------------------  ---------  -----  ---------  ----------  ----------  -----------  --------  ---------
+qwen2.5-1.5b-instruct-int8_weight_only  MMLU       14042  2.238 s    —           —           44.27 tok/s       776         99
+
+2026-11-21 23:27:49 - evalscope - INFO: Benchmark mmlu evaluation finished.
+2026-11-21 23:27:49 - evalscope - INFO: Running[eval]  33%| 1/3 [Elapsed: 21:42 < Remaining: 43:25, 1302.91s/benchmark]
+2026-11-21 23:27:49 - evalscope - INFO: Start loading benchmark dataset: mmlu_pro
+2026-11-21 23:27:51 - evalscope - INFO: mmlu_pro: 12032 samples to evaluate (14 subsets)
+2026-11-21 23:27:51 - evalscope - INFO: Subsets of mmlu_pro: ['computer science', 'math', 'chemistry', 'engineering', 'law', 'biology', 'health', 'physics', 'business', 'philosophy', 'economics', 'other', 'psychology', 'history']
+2026-11-21 23:28:51 - evalscope - INFO: Evaluating[mmlu_pro]   8%| 1006/12032 [Elapsed: 01:00 < Remaining: 13:57, 13.16it/s]
+2026-11-21 23:29:52 - evalscope - INFO: Evaluating[mmlu_pro]  15%| 1771/12032 [Elapsed: 02:01 < Remaining: 11:28, 14.90it/s]
+2026-11-21 23:30:53 - evalscope - INFO: Evaluating[mmlu_pro]  24%| 2906/12032 [Elapsed: 03:02 < Remaining: 06:31, 23.30it/s]
+2026-11-21 23:31:54 - evalscope - INFO: Evaluating[mmlu_pro]  40%| 4855/12032 [Elapsed: 04:02 < Remaining: 03:08, 38.09it/s]
+2026-11-21 23:32:54 - evalscope - INFO: Evaluating[mmlu_pro]  58%| 6919/12032 [Elapsed: 05:03 < Remaining: 04:36, 18.46it/s]
+2026-11-21 23:33:55 - evalscope - INFO: Evaluating[mmlu_pro]  67%| 8083/12032 [Elapsed: 06:04 < Remaining: 04:17, 15.32it/s]
+2026-11-21 23:34:56 - evalscope - INFO: Evaluating[mmlu_pro]  77%| 9296/12032 [Elapsed: 07:05 < Remaining: 01:34, 28.80it/s]
+2026-11-21 23:35:56 - evalscope - INFO: Evaluating[mmlu_pro]  94%| 11366/12032 [Elapsed: 08:05 < Remaining: 00:20, 32.51it/s]
+2026-11-21 23:36:13 - evalscope - INFO: Evaluating[mmlu_pro] 100%| 12032/12032 [Elapsed: 08:22 < Remaining: 00:00, 37.37it/s]
+2026-11-21 23:36:13 - evalscope - INFO: mmlu_pro: predictions complete, aggregating scores...
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: computer science
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: math
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: chemistry
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: engineering
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: law
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: biology
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: health
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: physics
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: business
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: philosophy
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: economics
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: other
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: psychology
+2026-11-21 23:36:13 - evalscope - INFO: Aggregating scores for subset: history
+2026-11-21 23:36:13 - evalscope - INFO: Generating report...
+2026-11-21 23:36:13 - evalscope - INFO: 
+mmlu_pro report table:
+┌────────────────────────────────────────┬───────────┬────────────┬──────────────────┬───────┬───────────┬─────────┐
+│ Model                                  │ Dataset   │ Metric     │ Subset           │   Num │   Correct │ Score   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ computer science │   410 │       128 │ 31.2%   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ math             │  1351 │       292 │ 21.6%   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ chemistry        │  1132 │       203 │ 17.9%   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ engineering      │   969 │       240 │ 24.8%   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ law              │  1101 │       187 │ 17%     │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ biology          │   717 │       416 │ 58%     │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ health           │   818 │       233 │ 28.5%   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ physics          │  1299 │       230 │ 17.7%   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ business         │   789 │       165 │ 20.9%   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ philosophy       │   499 │       113 │ 22.7%   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ economics        │   844 │       331 │ 39.2%   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ other            │   924 │       252 │ 27.3%   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ psychology       │   798 │       368 │ 46.1%   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ history          │   381 │       119 │ 31.2%   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ OVERALL          │ 12032 │      3277 │ 27.2%   │
+└────────────────────────────────────────┴───────────┴────────────┴──────────────────┴───────┴───────────┴─────────┘ 
+
+2026-11-21 23:36:13 - evalscope - INFO: Skipping report analysis (`analysis_report=False`).
+2026-11-21 23:36:13 - evalscope - INFO: Dump report to: ./eval_outputs/qwen2.5-1.5b-instruct-int8_weight_only/20261121_230606/reports/qwen2.5-1.5b-instruct-int8_weight_only/mmlu_pro.json 
+
+2026-11-21 23:36:13 - evalscope - INFO: 
+mmlu_pro perf table:
+Model                                   Dataset      Num  Avg Lat    Avg TTFT    Avg TPOT    Avg Thpt       Avg In    Avg Out
+--------------------------------------  ---------  -----  ---------  ----------  ----------  -----------  --------  ---------
+qwen2.5-1.5b-instruct-int8_weight_only  MMLU-Pro   12032  0.715 s    —           —           30.65 tok/s      1404         22
+
+2026-11-21 23:36:13 - evalscope - INFO: Benchmark mmlu_pro evaluation finished.
+2026-11-21 23:36:13 - evalscope - INFO: Running[eval]  67%| 2/3 [Elapsed: 30:06 < Remaining: 13:52, 832.89s/benchmark]
+2026-11-21 23:36:13 - evalscope - INFO: Start loading benchmark dataset: hellaswag
+2026-11-21 23:36:14 - evalscope - INFO: hellaswag: 10042 samples to evaluate (1 subset)
+2026-11-21 23:36:14 - evalscope - INFO: Subsets of hellaswag: ['default']
+2026-11-21 23:37:14 - evalscope - INFO: Evaluating[hellaswag]  51%| 5082/10042 [Elapsed: 01:00 < Remaining: 01:06, 74.10it/s]
+2026-11-21 23:38:15 - evalscope - INFO: Evaluating[hellaswag]  93%| 9336/10042 [Elapsed: 02:00 < Remaining: 00:10, 69.67it/s]
+2026-11-21 23:38:24 - evalscope - INFO: Evaluating[hellaswag] 100%| 10042/10042 [Elapsed: 02:10 < Remaining: 00:00, 74.22it/s]
+2026-11-21 23:38:24 - evalscope - INFO: hellaswag: predictions complete, aggregating scores...
+2026-11-21 23:38:24 - evalscope - INFO: Aggregating scores for subset: default
+2026-11-21 23:38:24 - evalscope - INFO: Generating report...
+2026-11-21 23:38:24 - evalscope - INFO: 
+hellaswag report table:
+┌────────────────────────────────────────┬───────────┬────────────┬──────────┬───────┬───────────┬─────────┐
+│ Model                                  │ Dataset   │ Metric     │ Subset   │   Num │   Correct │ Score   │
+├────────────────────────────────────────┼───────────┼────────────┼──────────┼───────┼───────────┼─────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ HellaSwag │ Accuracy ↑ │ default  │ 10042 │      5888 │ 58.6%   │
+└────────────────────────────────────────┴───────────┴────────────┴──────────┴───────┴───────────┴─────────┘ 
+
+2026-11-21 23:38:24 - evalscope - INFO: Skipping report analysis (`analysis_report=False`).
+2026-11-21 23:38:24 - evalscope - INFO: Dump report to: ./eval_outputs/qwen2.5-1.5b-instruct-int8_weight_only/20261121_230606/reports/qwen2.5-1.5b-instruct-int8_weight_only/hellaswag.json 
+
+2026-11-21 23:38:24 - evalscope - INFO: 
+hellaswag perf table:
+Model                                   Dataset      Num  Avg Lat    Avg TTFT    Avg TPOT    Avg Thpt      Avg In    Avg Out
+--------------------------------------  ---------  -----  ---------  ----------  ----------  ----------  --------  ---------
+qwen2.5-1.5b-instruct-int8_weight_only  HellaSwag  10042  0.309 s    —           —           16.2 tok/s       245          5
+
+2026-11-21 23:38:24 - evalscope - INFO: Benchmark hellaswag evaluation finished.
+2026-11-21 23:38:24 - evalscope - INFO: Running[eval] 100%| 3/3 [Elapsed: 32:17 < Remaining: 00:00, 512.40s/benchmark]
+2026-11-21 23:38:24 - evalscope - INFO: Overall report table: 
+┌────────────────────────────────────────┬───────────┬────────────┬─────────────────────────────────────┬───────┬───────────┬─────────┬────────────────┐
+│ Model                                  │ Dataset   │ Metric     │ Subset                              │   Num │   Correct │ Score   │ Category       │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ HellaSwag │ Accuracy ↑ │ default                             │ 10042 │      5888 │ 58.6%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ formal_logic                        │   126 │        54 │ 42.9%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_european_history        │   165 │       123 │ 74.6%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_us_history              │   204 │       138 │ 67.7%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_world_history           │   237 │       168 │ 70.9%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ international_law                   │   121 │        83 │ 68.6%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ jurisprudence                       │   108 │        73 │ 67.6%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ logical_fallacies                   │   163 │       113 │ 69.3%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ moral_disputes                      │   346 │       188 │ 54.3%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ moral_scenarios                     │   895 │       276 │ 30.8%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ philosophy                          │   311 │       162 │ 52.1%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ prehistory                          │   324 │       207 │ 63.9%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ professional_law                    │  1534 │       570 │ 37.2%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ world_religions                     │   171 │       119 │ 69.6%   │ Humanities     │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ anatomy                             │   135 │        66 │ 48.9%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ business_ethics                     │   100 │        63 │ 63%     │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ clinical_knowledge                  │   265 │       172 │ 64.9%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ college_medicine                    │   173 │        93 │ 53.8%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ global_facts                        │   100 │        25 │ 25%     │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ human_aging                         │   223 │       115 │ 51.6%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ management                          │   103 │        68 │ 66%     │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ marketing                           │   234 │       182 │ 77.8%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ medical_genetics                    │   100 │        57 │ 57%     │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ miscellaneous                       │   783 │       536 │ 68.5%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ nutrition                           │   306 │       185 │ 60.5%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ professional_accounting             │   282 │       122 │ 43.3%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ professional_medicine               │   272 │       137 │ 50.4%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ virology                            │   166 │        77 │ 46.4%   │ Other          │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ abstract_algebra                    │   100 │        32 │ 32%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ astronomy                           │   152 │       103 │ 67.8%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ college_biology                     │   144 │        87 │ 60.4%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ college_chemistry                   │   100 │        38 │ 38%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ college_computer_science            │   100 │        35 │ 35%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ college_mathematics                 │   100 │        27 │ 27%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ college_physics                     │   102 │        40 │ 39.2%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ computer_security                   │   100 │        64 │ 64%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ conceptual_physics                  │   235 │       139 │ 59.2%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ electrical_engineering              │   145 │        84 │ 57.9%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ elementary_mathematics              │   378 │       298 │ 78.8%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_biology                 │   310 │       211 │ 68.1%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_chemistry               │   203 │        90 │ 44.3%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_computer_science        │   100 │        65 │ 65%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_mathematics             │   270 │       137 │ 50.7%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_physics                 │   151 │        56 │ 37.1%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_statistics              │   216 │       115 │ 53.2%   │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ machine_learning                    │   112 │        37 │ 33%     │ STEM           │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ econometrics                        │   114 │        47 │ 41.2%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_geography               │   198 │       133 │ 67.2%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_government_and_politics │   193 │       143 │ 74.1%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_macroeconomics          │   390 │       218 │ 55.9%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_microeconomics          │   238 │       138 │ 58%     │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ high_school_psychology              │   545 │       413 │ 75.8%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ human_sexuality                     │   131 │        80 │ 61.1%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ professional_psychology             │   612 │       349 │ 57%     │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ public_relations                    │   110 │        64 │ 58.2%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ security_studies                    │   245 │       172 │ 70.2%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ sociology                           │   201 │       145 │ 72.1%   │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ us_foreign_policy                   │   100 │        74 │ 74%     │ Social Science │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU      │ Accuracy ↑ │ OVERALL                             │ 14042 │      7806 │ 55.6%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ computer science                    │   410 │       128 │ 31.2%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ math                                │  1351 │       292 │ 21.6%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ chemistry                           │  1132 │       203 │ 17.9%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ engineering                         │   969 │       240 │ 24.8%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ law                                 │  1101 │       187 │ 17%     │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ biology                             │   717 │       416 │ 58%     │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ health                              │   818 │       233 │ 28.5%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ physics                             │  1299 │       230 │ 17.7%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ business                            │   789 │       165 │ 20.9%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ philosophy                          │   499 │       113 │ 22.7%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ economics                           │   844 │       331 │ 39.2%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ other                               │   924 │       252 │ 27.3%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ psychology                          │   798 │       368 │ 46.1%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ history                             │   381 │       119 │ 31.2%   │ -              │
+├────────────────────────────────────────┼───────────┼────────────┼─────────────────────────────────────┼───────┼───────────┼─────────┼────────────────┤
+│ qwen2.5-1.5b-instruct-int8_weight_only │ MMLU-Pro  │ Accuracy ↑ │ OVERALL                             │ 12032 │      3277 │ 27.2%   │ -              │
+└────────────────────────────────────────┴───────────┴────────────┴─────────────────────────────────────┴───────┴───────────┴─────────┴────────────────┘ 
+
+2026-11-21 23:38:24 - evalscope - INFO: Overall perf table: 
+Model                                   Dataset      Num  Avg Lat    Avg TTFT    Avg TPOT    Avg Thpt       Avg In    Avg Out
+--------------------------------------  ---------  -----  ---------  ----------  ----------  -----------  --------  ---------
+qwen2.5-1.5b-instruct-int8_weight_only  HellaSwag  10042  0.309 s    —           —           16.2 tok/s        245          5
+qwen2.5-1.5b-instruct-int8_weight_only  MMLU       14042  2.238 s    —           —           44.27 tok/s       776         99
+qwen2.5-1.5b-instruct-int8_weight_only  MMLU-Pro   12032  0.715 s    —           —           30.65 tok/s      1404         22 
+
+2026-11-21 23:38:26 - evalscope - INFO: HTML report generated: /home/ivan_poblette/msts/CUCEI/Advnn/FinalProyect/eval_outputs/qwen2.5-1.5b-instruct-int8_weight_only/20261121_230606/reports/report.html
+2026-11-21 23:38:26 - evalscope - INFO: Finished evaluation for qwen2.5-1.5b-instruct-int8_weight_only on ['mmlu', 'mmlu_pro', 'hellaswag']
+2026-11-21 23:38:26 - evalscope - INFO: Output directory: ./eval_outputs/qwen2.5-1.5b-instruct-int8_weight_only/20261121_230606

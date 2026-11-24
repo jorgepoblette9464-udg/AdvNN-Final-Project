@@ -8,6 +8,7 @@ dependencies = [
     "evalscope[app,perf]>=1.14.1",
     "vllm>=0.21.0",
     "torchao>=0.13.0",
+    "accelerate>=1.16.0",
 ]
 
 [dependency-groups]
