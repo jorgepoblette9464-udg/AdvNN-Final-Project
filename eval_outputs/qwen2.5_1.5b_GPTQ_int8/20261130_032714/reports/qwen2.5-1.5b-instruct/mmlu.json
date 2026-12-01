@@ -1,0 +1,997 @@
+{
+    "schema_version": 2,
+    "name": "qwen2.5-1.5b-instruct@mmlu",
+    "dataset_name": "mmlu",
+    "dataset_pretty_name": "MMLU",
+    "dataset_description": "\n## Overview\n\nMMLU (Massive Multitask Language Understanding) is a comprehensive evaluation benchmark designed to measure knowledge acquired during pretraining. It covers 57 subjects across STEM, humanities, social sciences, and other domains, ranging from elementary to professional difficulty levels.\n\n## Task Description\n\n- **Task Type**: Multiple-Choice Question Answering\n- **Input**: Question with four answer choices (A, B, C, D)\n- **Output**: Single correct answer letter\n- **Subjects**: 57 subjects organized into 4 categories (STEM, Humanities, Social Sciences, Other)\n\n## Key Features\n\n- Covers diverse knowledge domains from elementary to advanced professional levels\n- Tests both factual knowledge and reasoning abilities\n- Includes subjects like abstract algebra, anatomy, astronomy, business ethics, and more\n- Standard benchmark for measuring LLM knowledge breadth\n\n## Evaluation Notes\n\n- Default configuration uses **5-shot** examples from the dev split\n- Supports Chain-of-Thought (CoT) prompting for improved reasoning\n- Results can be aggregated by subject or category (STEM, Humanities, Social Sciences, Other)\n- Use `subset_list` parameter to evaluate specific subjects\n",
+    "model_name": "qwen2.5-1.5b-instruct",
+    "metrics": [
+        {
+            "identity": {
+                "name": "accuracy",
+                "aggregation": "mean",
+                "dimensions": {}
+            },
+            "legacy_name": null,
+            "num": 14042,
+            "num_correct": 7482,
+            "score": 0.5328,
+            "macro_score": 0.5383,
+            "categories": [
+                {
+                    "name": [
+                        "Humanities"
+                    ],
+                    "num": 4705,
+                    "num_correct": 2282,
+                    "score": 0.485,
+                    "macro_score": 0.5945,
+                    "subsets": [
+                        {
+                            "name": "formal_logic",
+                            "score": 0.3889,
+                            "num": 126,
+                            "num_correct": 49,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_european_history",
+                            "score": 0.7333,
+                            "num": 165,
+                            "num_correct": 121,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_us_history",
+                            "score": 0.6225,
+                            "num": 204,
+                            "num_correct": 127,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_world_history",
+                            "score": 0.7089,
+                            "num": 237,
+                            "num_correct": 168,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "international_law",
+                            "score": 0.686,
+                            "num": 121,
+                            "num_correct": 83,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "jurisprudence",
+                            "score": 0.7037,
+                            "num": 108,
+                            "num_correct": 76,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "logical_fallacies",
+                            "score": 0.6626,
+                            "num": 163,
+                            "num_correct": 108,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "moral_disputes",
+                            "score": 0.6098,
+                            "num": 346,
+                            "num_correct": 211,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "moral_scenarios",
+                            "score": 0.2827,
+                            "num": 895,
+                            "num_correct": 253,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "philosophy",
+                            "score": 0.582,
+                            "num": 311,
+                            "num_correct": 181,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "prehistory",
+                            "score": 0.6389,
+                            "num": 324,
+                            "num_correct": 207,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "professional_law",
+                            "score": 0.3729,
+                            "num": 1534,
+                            "num_correct": 572,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "world_religions",
+                            "score": 0.7368,
+                            "num": 171,
+                            "num_correct": 126,
+                            "metadata": null,
+                            "is_aggregate": false
+                        }
+                    ]
+                },
+                {
+                    "name": [
+                        "Other"
+                    ],
+                    "num": 3242,
+                    "num_correct": 1862,
+                    "score": 0.5744,
+                    "macro_score": 0.5496,
+                    "subsets": [
+                        {
+                            "name": "anatomy",
+                            "score": 0.4593,
+                            "num": 135,
+                            "num_correct": 62,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "business_ethics",
+                            "score": 0.64,
+                            "num": 100,
+                            "num_correct": 64,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "clinical_knowledge",
+                            "score": 0.634,
+                            "num": 265,
+                            "num_correct": 168,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "college_medicine",
+                            "score": 0.5896,
+                            "num": 173,
+                            "num_correct": 102,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "global_facts",
+                            "score": 0.25,
+                            "num": 100,
+                            "num_correct": 25,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "human_aging",
+                            "score": 0.5471,
+                            "num": 223,
+                            "num_correct": 122,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "management",
+                            "score": 0.6311,
+                            "num": 103,
+                            "num_correct": 65,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "marketing",
+                            "score": 0.8077,
+                            "num": 234,
+                            "num_correct": 189,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "medical_genetics",
+                            "score": 0.59,
+                            "num": 100,
+                            "num_correct": 59,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "miscellaneous",
+                            "score": 0.6667,
+                            "num": 783,
+                            "num_correct": 522,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "nutrition",
+                            "score": 0.6046,
+                            "num": 306,
+                            "num_correct": 185,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "professional_accounting",
+                            "score": 0.4007,
+                            "num": 282,
+                            "num_correct": 113,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "professional_medicine",
+                            "score": 0.386,
+                            "num": 272,
+                            "num_correct": 105,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "virology",
+                            "score": 0.488,
+                            "num": 166,
+                            "num_correct": 81,
+                            "metadata": null,
+                            "is_aggregate": false
+                        }
+                    ]
+                },
+                {
+                    "name": [
+                        "STEM"
+                    ],
+                    "num": 3018,
+                    "num_correct": 1416,
+                    "score": 0.4692,
+                    "macro_score": 0.4617,
+                    "subsets": [
+                        {
+                            "name": "abstract_algebra",
+                            "score": 0.29,
+                            "num": 100,
+                            "num_correct": 29,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "astronomy",
+                            "score": 0.6118,
+                            "num": 152,
+                            "num_correct": 93,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "college_biology",
+                            "score": 0.6181,
+                            "num": 144,
+                            "num_correct": 89,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "college_chemistry",
+                            "score": 0.33,
+                            "num": 100,
+                            "num_correct": 33,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "college_computer_science",
+                            "score": 0.53,
+                            "num": 100,
+                            "num_correct": 53,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "college_mathematics",
+                            "score": 0.35,
+                            "num": 100,
+                            "num_correct": 35,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "college_physics",
+                            "score": 0.3627,
+                            "num": 102,
+                            "num_correct": 37,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "computer_security",
+                            "score": 0.69,
+                            "num": 100,
+                            "num_correct": 69,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "conceptual_physics",
+                            "score": 0.5106,
+                            "num": 235,
+                            "num_correct": 120,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "electrical_engineering",
+                            "score": 0.5379,
+                            "num": 145,
+                            "num_correct": 78,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "elementary_mathematics",
+                            "score": 0.4206,
+                            "num": 378,
+                            "num_correct": 159,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_biology",
+                            "score": 0.6645,
+                            "num": 310,
+                            "num_correct": 206,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_chemistry",
+                            "score": 0.4335,
+                            "num": 203,
+                            "num_correct": 88,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_computer_science",
+                            "score": 0.52,
+                            "num": 100,
+                            "num_correct": 52,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_mathematics",
+                            "score": 0.3741,
+                            "num": 270,
+                            "num_correct": 101,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_physics",
+                            "score": 0.3245,
+                            "num": 151,
+                            "num_correct": 49,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_statistics",
+                            "score": 0.4028,
+                            "num": 216,
+                            "num_correct": 87,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "machine_learning",
+                            "score": 0.3393,
+                            "num": 112,
+                            "num_correct": 38,
+                            "metadata": null,
+                            "is_aggregate": false
+                        }
+                    ]
+                },
+                {
+                    "name": [
+                        "Social Science"
+                    ],
+                    "num": 3077,
+                    "num_correct": 1922,
+                    "score": 0.6246,
+                    "macro_score": 0.6266,
+                    "subsets": [
+                        {
+                            "name": "econometrics",
+                            "score": 0.4035,
+                            "num": 114,
+                            "num_correct": 46,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_geography",
+                            "score": 0.7222,
+                            "num": 198,
+                            "num_correct": 143,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_government_and_politics",
+                            "score": 0.7513,
+                            "num": 193,
+                            "num_correct": 145,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_macroeconomics",
+                            "score": 0.5,
+                            "num": 390,
+                            "num_correct": 195,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_microeconomics",
+                            "score": 0.563,
+                            "num": 238,
+                            "num_correct": 134,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "high_school_psychology",
+                            "score": 0.7339,
+                            "num": 545,
+                            "num_correct": 400,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "human_sexuality",
+                            "score": 0.6336,
+                            "num": 131,
+                            "num_correct": 83,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "professional_psychology",
+                            "score": 0.5474,
+                            "num": 612,
+                            "num_correct": 335,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "public_relations",
+                            "score": 0.4818,
+                            "num": 110,
+                            "num_correct": 53,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "security_studies",
+                            "score": 0.6612,
+                            "num": 245,
+                            "num_correct": 162,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "sociology",
+                            "score": 0.7313,
+                            "num": 201,
+                            "num_correct": 147,
+                            "metadata": null,
+                            "is_aggregate": false
+                        },
+                        {
+                            "name": "us_foreign_policy",
+                            "score": 0.79,
+                            "num": 100,
+                            "num_correct": 79,
+                            "metadata": null,
+                            "is_aggregate": false
+                        }
+                    ]
+                }
+            ],
+            "semantics": {
+                "semantic_id": "quality.accuracy.ratio",
+                "metric_name": "Accuracy",
+                "display_name": null,
+                "kind": "quality",
+                "direction": "higher_is_better",
+                "raw_unit": null,
+                "value_range": {
+                    "min": 0.0,
+                    "max": 1.0
+                },
+                "display_kind": "percent",
+                "display_multiplier": 100.0,
+                "display_unit": "%",
+                "display_precision": 1
+            }
+        }
+    ],
+    "analysis": "N/A",
+    "perf_metrics": {
+        "summary": {
+            "n_samples": 14042,
+            "latency": {
+                "mean": 0.305692,
+                "std": 0.845363,
+                "min": 0.074709,
+                "25%": 0.143867,
+                "50%": 0.160473,
+                "75%": 0.198095,
+                "90%": 0.339542,
+                "99%": 5.526293,
+                "max": 10.648981
+            },
+            "throughput": {
+                "avg_output_tps": 40.74,
+                "avg_req_ps": 3.2713
+            },
+            "usage": {
+                "input_tokens": {
+                    "mean": 776.32709,
+                    "std": 507.338822,
+                    "min": 320.0,
+                    "25%": 460.0,
+                    "50%": 604.0,
+                    "75%": 741.0,
+                    "90%": 1683.0,
+                    "99%": 2747.59,
+                    "max": 3174.0
+                },
+                "output_tokens": {
+                    "mean": 12.453568,
+                    "std": 52.365882,
+                    "min": 2.0,
+                    "25%": 5.0,
+                    "50%": 5.0,
+                    "75%": 5.0,
+                    "90%": 5.0,
+                    "99%": 337.0,
+                    "max": 512.0
+                },
+                "total_tokens": {
+                    "mean": 788.780658,
+                    "std": 507.358515,
+                    "min": 325.0,
+                    "25%": 468.0,
+                    "50%": 613.0,
+                    "75%": 785.0,
+                    "90%": 1688.0,
+                    "99%": 2752.59,
+                    "max": 3179.0
+                },
+                "total_input_tokens": 10901185,
+                "total_output_tokens": 174873,
+                "total_tokens_count": 11076058
+            }
+        },
+        "coverage": {
+            "requests_with_metrics": 14042,
+            "total_requests": 14042
+        },
+        "metric_semantics": {
+            "n_samples": {
+                "semantic_id": "diagnostic.count.items",
+                "metric_name": "Samples",
+                "display_name": null,
+                "kind": "diagnostic",
+                "direction": "none",
+                "raw_unit": null,
+                "value_range": null,
+                "display_kind": "number",
+                "display_multiplier": null,
+                "display_unit": null,
+                "display_precision": 0
+            },
+            "latency": {
+                "semantic_id": "perf.latency.seconds",
+                "metric_name": "Latency",
+                "display_name": null,
+                "kind": "quality",
+                "direction": "lower_is_better",
+                "raw_unit": "s",
+                "value_range": null,
+                "display_kind": "number",
+                "display_multiplier": null,
+                "display_unit": "s",
+                "display_precision": 3
+            },
+            "throughput.avg_output_tps": {
+                "semantic_id": "perf.throughput.tokens_per_second",
+                "metric_name": "Output Throughput",
+                "display_name": null,
+                "kind": "quality",
+                "direction": "higher_is_better",
+                "raw_unit": "tok/s",
+                "value_range": null,
+                "display_kind": "number",
+                "display_multiplier": null,
+                "display_unit": "tok/s",
+                "display_precision": 2
+            },
+            "throughput.avg_req_ps": {
+                "semantic_id": "perf.throughput.requests_per_second",
+                "metric_name": "Request Throughput",
+                "display_name": null,
+                "kind": "quality",
+                "direction": "higher_is_better",
+                "raw_unit": "req/s",
+                "value_range": null,
+                "display_kind": "number",
+                "display_multiplier": null,
+                "display_unit": "req/s",
+                "display_precision": 2
+            },
+            "usage.input_tokens": {
+                "semantic_id": "diagnostic.count.items",
+                "metric_name": "Input Tokens",
+                "display_name": null,
+                "kind": "diagnostic",
+                "direction": "none",
+                "raw_unit": null,
+                "value_range": null,
+                "display_kind": "number",
+                "display_multiplier": null,
+                "display_unit": null,
+                "display_precision": 0
+            },
+            "usage.output_tokens": {
+                "semantic_id": "diagnostic.count.items",
+                "metric_name": "Output Tokens",
+                "display_name": null,
+                "kind": "diagnostic",
+                "direction": "none",
+                "raw_unit": null,
+                "value_range": null,
+                "display_kind": "number",
+                "display_multiplier": null,
+                "display_unit": null,
+                "display_precision": 0
+            },
+            "usage.total_tokens": {
+                "semantic_id": "diagnostic.count.items",
+                "metric_name": "Total Tokens",
+                "display_name": null,
+                "kind": "diagnostic",
+                "direction": "none",
+                "raw_unit": null,
+                "value_range": null,
+                "display_kind": "number",
+                "display_multiplier": null,
+                "display_unit": null,
+                "display_precision": 0
+            }
+        }
+    },
+    "primary_metric_identity": {
+        "name": "accuracy",
+        "aggregation": "mean",
+        "dimensions": {}
+    },
+    "primary_metric_unavailable_reason": null,
+    "judge_summary": null,
+    "execution_summary": {
+        "requested": 14042,
+        "succeeded": 14042,
+        "errored": 0,
+        "incomplete": false,
+        "subsets": {
+            "abstract_algebra": {
+                "requested": 100,
+                "succeeded": 100,
+                "errored": 0
+            },
+            "anatomy": {
+                "requested": 135,
+                "succeeded": 135,
+                "errored": 0
+            },
+            "astronomy": {
+                "requested": 152,
+                "succeeded": 152,
+                "errored": 0
+            },
+            "business_ethics": {
+                "requested": 100,
+                "succeeded": 100,
+                "errored": 0
+            },
+            "clinical_knowledge": {
+                "requested": 265,
+                "succeeded": 265,
+                "errored": 0
+            },
+            "college_biology": {
+                "requested": 144,
+                "succeeded": 144,
+                "errored": 0
+            },
+            "college_chemistry": {
+                "requested": 100,
+                "succeeded": 100,
+                "errored": 0
+            },
+            "college_computer_science": {
+                "requested": 100,
+                "succeeded": 100,
+                "errored": 0
+            },
+            "college_mathematics": {
+                "requested": 100,
+                "succeeded": 100,
+                "errored": 0
+            },
+            "college_medicine": {
+                "requested": 173,
+                "succeeded": 173,
+                "errored": 0
+            },
+            "college_physics": {
+                "requested": 102,
+                "succeeded": 102,
+                "errored": 0
+            },
+            "computer_security": {
+                "requested": 100,
+                "succeeded": 100,
+                "errored": 0
+            },
+            "conceptual_physics": {
+                "requested": 235,
+                "succeeded": 235,
+                "errored": 0
+            },
+            "econometrics": {
+                "requested": 114,
+                "succeeded": 114,
+                "errored": 0
+            },
+            "electrical_engineering": {
+                "requested": 145,
+                "succeeded": 145,
+                "errored": 0
+            },
+            "elementary_mathematics": {
+                "requested": 378,
+                "succeeded": 378,
+                "errored": 0
+            },
+            "formal_logic": {
+                "requested": 126,
+                "succeeded": 126,
+                "errored": 0
+            },
+            "global_facts": {
+                "requested": 100,
+                "succeeded": 100,
+                "errored": 0
+            },
+            "high_school_biology": {
+                "requested": 310,
+                "succeeded": 310,
+                "errored": 0
+            },
+            "high_school_chemistry": {
+                "requested": 203,
+                "succeeded": 203,
+                "errored": 0
+            },
+            "high_school_computer_science": {
+                "requested": 100,
+                "succeeded": 100,
+                "errored": 0
+            },
+            "high_school_european_history": {
+                "requested": 165,
+                "succeeded": 165,
+                "errored": 0
+            },
+            "high_school_geography": {
+                "requested": 198,
+                "succeeded": 198,
+                "errored": 0
+            },
+            "high_school_government_and_politics": {
+                "requested": 193,
+                "succeeded": 193,
+                "errored": 0
+            },
+            "high_school_macroeconomics": {
+                "requested": 390,
+                "succeeded": 390,
+                "errored": 0
+            },
+            "high_school_mathematics": {
+                "requested": 270,
+                "succeeded": 270,
+                "errored": 0
+            },
+            "high_school_microeconomics": {
+                "requested": 238,
+                "succeeded": 238,
+                "errored": 0
+            },
+            "high_school_physics": {
+                "requested": 151,
+                "succeeded": 151,
+                "errored": 0
+            },
+            "high_school_psychology": {
+                "requested": 545,
+                "succeeded": 545,
+                "errored": 0
+            },
+            "high_school_statistics": {
+                "requested": 216,
+                "succeeded": 216,
+                "errored": 0
+            },
+            "high_school_us_history": {
+                "requested": 204,
+                "succeeded": 204,
+                "errored": 0
+            },
+            "high_school_world_history": {
+                "requested": 237,
+                "succeeded": 237,
+                "errored": 0
+            },
+            "human_aging": {
+                "requested": 223,
+                "succeeded": 223,
+                "errored": 0
+            },
+            "human_sexuality": {
+                "requested": 131,
+                "succeeded": 131,
+                "errored": 0
+            },
+            "international_law": {
+                "requested": 121,
+                "succeeded": 121,
+                "errored": 0
+            },
+            "jurisprudence": {
+                "requested": 108,
+                "succeeded": 108,
+                "errored": 0
+            },
+            "logical_fallacies": {
+                "requested": 163,
+                "succeeded": 163,
+                "errored": 0
+            },
+            "machine_learning": {
+                "requested": 112,
+                "succeeded": 112,
+                "errored": 0
+            },
+            "management": {
+                "requested": 103,
+                "succeeded": 103,
+                "errored": 0
+            },
+            "marketing": {
+                "requested": 234,
+                "succeeded": 234,
+                "errored": 0
+            },
+            "medical_genetics": {
+                "requested": 100,
+                "succeeded": 100,
+                "errored": 0
+            },
+            "miscellaneous": {
+                "requested": 783,
+                "succeeded": 783,
+                "errored": 0
+            },
+            "moral_disputes": {
+                "requested": 346,
+                "succeeded": 346,
+                "errored": 0
+            },
+            "moral_scenarios": {
+                "requested": 895,
+                "succeeded": 895,
+                "errored": 0
+            },
+            "nutrition": {
+                "requested": 306,
+                "succeeded": 306,
+                "errored": 0
+            },
+            "philosophy": {
+                "requested": 311,
+                "succeeded": 311,
+                "errored": 0
+            },
+            "prehistory": {
+                "requested": 324,
+                "succeeded": 324,
+                "errored": 0
+            },
+            "professional_accounting": {
+                "requested": 282,
+                "succeeded": 282,
+                "errored": 0
+            },
+            "professional_law": {
+                "requested": 1534,
+                "succeeded": 1534,
+                "errored": 0
+            },
+            "professional_medicine": {
+                "requested": 272,
+                "succeeded": 272,
+                "errored": 0
+            },
+            "professional_psychology": {
+                "requested": 612,
+                "succeeded": 612,
+                "errored": 0
+            },
+            "public_relations": {
+                "requested": 110,
+                "succeeded": 110,
+                "errored": 0
+            },
+            "security_studies": {
+                "requested": 245,
+                "succeeded": 245,
+                "errored": 0
+            },
+            "sociology": {
+                "requested": 201,
+                "succeeded": 201,
+                "errored": 0
+            },
+            "us_foreign_policy": {
+                "requested": 100,
+                "succeeded": 100,
+                "errored": 0
+            },
+            "virology": {
+                "requested": 166,
+                "succeeded": 166,
+                "errored": 0
+            },
+            "world_religions": {
+                "requested": 171,
+                "succeeded": 171,
+                "errored": 0
+            }
+        }
+    },
+    "num": 14042
+}

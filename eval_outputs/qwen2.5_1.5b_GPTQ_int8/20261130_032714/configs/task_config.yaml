@@ -1,0 +1,278 @@
+agent_config: null
+analysis_report: false
+api_key: '**********'
+api_url: http://127.0.0.1:8801/v1
+chat_template: null
+collect_perf: true
+dataset_args: {}
+dataset_dir: /home/ivan_poblette/.cache/modelscope/hub/datasets
+dataset_hub: modelscope
+datasets:
+- mmlu
+- mmlu_pro
+- hellaswag
+debug: false
+dry_run: false
+enable_progress_tracker: false
+eval_backend: Native
+eval_batch_size: 32
+eval_config: null
+eval_type: openai_api
+evalscope_version: 1.15.0
+evaluation_identity:
+  benchmarks:
+    hellaswag:
+      cache_source: null
+      evaluation_version: v1.0
+      fingerprint: sha256:95f2f5f63a54faf37987ac85933a586a3e717b9b3d96cbe954881f5c35095f36
+      review_pending: false
+    mmlu:
+      cache_source: null
+      evaluation_version: v1.0
+      fingerprint: sha256:ffe1e0bc28371af3e9867889c13460eb1e20656966c82f38ae24ed74582ca6c2
+      review_pending: false
+    mmlu_pro:
+      cache_source: null
+      evaluation_version: v1.0
+      fingerprint: sha256:cc37b3091928fe3788c46384d10f927fc9eb36524e7481f098cba5e6094d1eda
+      review_pending: false
+  schema_version: 1
+generation_config:
+  batch_size: 32
+  max_tokens: 512
+  temperature: 0.0
+ignore_errors: false
+judge:
+  aggregation: mean
+  contract:
+    prompt_template: null
+    score_mapping: null
+    score_type: pattern
+    system_prompt: null
+  min_valid_judges: 1
+  models: []
+  position_swap: auto
+  repeats: 1
+  strategy: auto
+limit: null
+model: qwen2.5-1.5b-instruct
+model_args: {}
+model_id: qwen2.5-1.5b-instruct
+model_task: text_generation
+no_timestamp: false
+repeats: 1
+rerun_review: false
+resolved_benchmarks:
+  hellaswag:
+    aggregation: mean
+    dataset_hub: modelscope
+    dataset_id: evalscope/hellaswag
+    dataset_revision: null
+    default_subset: default
+    dependencies: {}
+    eval_split: validation
+    extra_params: {}
+    few_shot_num: 0
+    few_shot_prompt_template: null
+    few_shot_random: false
+    filters: null
+    max_image_bytes: null
+    metric_list:
+    - accuracy
+    name: hellaswag
+    primary_metric: null
+    prompt_template: 'Answer the following multiple choice question. The entire content
+      of your response should be of the following format: ''ANSWER: [LETTER]'' (without
+      quotes) where [LETTER] is one of {letters}.
+
+
+      {question}
+
+
+      {choices}'
+    query_template: null
+    sandbox_config: {}
+    shuffle: false
+    shuffle_choices: false
+    subset_list:
+    - default
+    system_prompt: null
+    train_split: null
+  mmlu:
+    aggregation: mean
+    dataset_hub: modelscope
+    dataset_id: cais/mmlu
+    dataset_revision: null
+    default_subset: all
+    dependencies: {}
+    eval_split: test
+    extra_params: {}
+    few_shot_num: 5
+    few_shot_prompt_template: null
+    few_shot_random: false
+    filters: null
+    max_image_bytes: null
+    metric_list:
+    - accuracy
+    name: mmlu
+    primary_metric: null
+    prompt_template: 'Answer the following multiple choice question. The last line
+      of your response should be of the following format: ''ANSWER: [LETTER]'' (without
+      quotes) where [LETTER] is one of {letters}. Think step by step before answering.
+
+
+      {question}
+
+
+      {choices}'
+    query_template: null
+    sandbox_config: {}
+    shuffle: false
+    shuffle_choices: false
+    subset_list:
+    - abstract_algebra
+    - anatomy
+    - astronomy
+    - business_ethics
+    - clinical_knowledge
+    - college_biology
+    - college_chemistry
+    - college_computer_science
+    - college_mathematics
+    - college_medicine
+    - college_physics
+    - computer_security
+    - conceptual_physics
+    - econometrics
+    - electrical_engineering
+    - elementary_mathematics
+    - formal_logic
+    - global_facts
+    - high_school_biology
+    - high_school_chemistry
+    - high_school_computer_science
+    - high_school_european_history
+    - high_school_geography
+    - high_school_government_and_politics
+    - high_school_macroeconomics
+    - high_school_mathematics
+    - high_school_microeconomics
+    - high_school_physics
+    - high_school_psychology
+    - high_school_statistics
+    - high_school_us_history
+    - high_school_world_history
+    - human_aging
+    - human_sexuality
+    - international_law
+    - jurisprudence
+    - logical_fallacies
+    - machine_learning
+    - management
+    - marketing
+    - medical_genetics
+    - miscellaneous
+    - moral_disputes
+    - moral_scenarios
+    - nutrition
+    - philosophy
+    - prehistory
+    - professional_accounting
+    - professional_law
+    - professional_medicine
+    - professional_psychology
+    - public_relations
+    - security_studies
+    - sociology
+    - us_foreign_policy
+    - virology
+    - world_religions
+    system_prompt: null
+    train_split: dev
+  mmlu_pro:
+    aggregation: mean
+    dataset_hub: modelscope
+    dataset_id: TIGER-Lab/MMLU-Pro
+    dataset_revision: null
+    default_subset: default
+    dependencies: {}
+    eval_split: test
+    extra_params: {}
+    few_shot_num: 5
+    few_shot_prompt_template: 'The following are multiple choice questions (with answers)
+      about {subject}. Think step by step and then finish your answer with ''ANSWER:
+      [LETTER]'' (without quotes) where [LETTER] is the correct letter choice.
+
+
+      {examples}
+
+      Answer the following multiple choice question. The last line of your response
+      should be of the following format: ''ANSWER: [LETTER]'' (without quotes) where
+      [LETTER] is one of {letters}. Think step by step before answering.
+
+
+      Question:
+
+      {question}
+
+      Options:
+
+      {choices}
+
+      '
+    few_shot_random: false
+    filters: null
+    max_image_bytes: null
+    metric_list:
+    - accuracy
+    name: mmlu_pro
+    primary_metric: null
+    prompt_template: 'Answer the following multiple choice question. The last line
+      of your response should be of the following format: ''ANSWER: [LETTER]'' (without
+      quotes) where [LETTER] is one of {letters}. Think step by step before answering.
+
+
+      Question:
+
+      {question}
+
+      Options:
+
+      {choices}
+
+      '
+    query_template: null
+    sandbox_config: {}
+    shuffle: false
+    shuffle_choices: false
+    subset_list:
+    - computer science
+    - math
+    - chemistry
+    - engineering
+    - law
+    - biology
+    - health
+    - physics
+    - business
+    - philosophy
+    - economics
+    - other
+    - psychology
+    - history
+    system_prompt: null
+    train_split: validation
+sandbox:
+  default_config: {}
+  enabled: false
+  engine: docker
+  manager_config: {}
+  pool_size: null
+sandbox_manager_config: {}
+sandbox_type: docker
+seed: 42
+stream: null
+timeout: null
+use_cache: null
+use_sandbox: false
+work_dir: ./eval_outputs/qwen2.5_1.5b_GPTQ_int8/20261130_032714

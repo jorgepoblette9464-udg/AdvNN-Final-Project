@@ -18,7 +18,7 @@ def _load_text(dataset: str, split: str) -> str:
     from datasets import load_dataset
 
     if dataset == "wikitext2":
-        ds = load_dataset("wikitext", "wikitext-2-raw-v1", split=split)
+        ds = load_dataset("SalesFORCE/wikitext", "wikitext-2-raw-v1", split=split)
         return "\n\n".join(ds["text"])
     if dataset == "c4":
         shard = "en/c4-train.00000-of-01024.json.gz" if split == "train" else "en/c4-validation.00000-of-00008.json.gz"
