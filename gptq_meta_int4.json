@@ -1,0 +1,19 @@
+{
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "method": "gptq",
+  "config": {
+    "bits": 4,
+    "symmetric": false,
+    "group_size": 128,
+    "block_size": 128,
+    "damp_percent": 0.01,
+    "act_order": false
+  },
+  "calibration": {
+    "dataset": "wikitext2",
+    "nsamples": 128,
+    "seqlen": 2048
+  },
+  "total_gptq_loss": 2271.411340095103,
+  "seconds": 248.7
+}
